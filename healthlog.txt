@@ -1,0 +1,74 @@
+System Health Check - 2025-09-10 15:35:19
+system date and time
+Wed Sep 10 15:35:19 IST 2025
+uptime
+up 9 minutes
+cpu
+ 15:35:19 up 9 min,  1 user,  load average: 0.01, 0.01, 0.00
+memory usage
+               total        used        free      shared  buff/cache   available
+Mem:            3842         442        3092           3         443        3399
+Swap:           1024           0        1024
+disk space
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   82G  157G  35% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G   82G  157G  35% /mnt/c
+tmpfs           1.9G   16K  1.9G   1% /run/user/1000
+Memory process
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         210  0.0  0.5 107008 21760 ?        Ssl  15:25   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          52  0.0  0.4  58648 18448 ?        S<s  15:25   0:00 /usr/lib/systemd/systemd-journald
+systemd+     159  0.0  0.3  21452 12672 ?        Ss   15:25   0:00 /usr/lib/systemd/systemd-resolved
+root           1  0.1  0.3  21528 12376 ?        Ss   15:25   0:00 /sbin/init
+root         179  0.0  0.3 1756096 12160 ?       Ssl  15:25   0:00 /usr/libexec/wsl-pro-service -vv
+service status
+nginx is NOT running 
+ssh is NOT running 
+System Health Check - 2025-09-10 15:38:54
+system date and time
+Wed Sep 10 15:38:54 IST 2025
+uptime
+up 13 minutes
+cpu
+ 15:38:54 up 13 min,  1 user,  load average: 0.00, 0.00, 0.00
+memory usage
+               total        used        free      shared  buff/cache   available
+Mem:            3842         445        3390           3         141        3396
+Swap:           1024           0        1024
+disk space
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   82G  157G  35% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G   82G  157G  35% /mnt/c
+tmpfs           1.9G   16K  1.9G   1% /run/user/1000
+Memory process
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         210  0.0  0.5 107008 21760 ?        Ssl  15:25   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          52  0.0  0.4  66844 18448 ?        S<s  15:25   0:00 /usr/lib/systemd/systemd-journald
+systemd+     159  0.0  0.3  21452 12672 ?        Ss   15:25   0:00 /usr/lib/systemd/systemd-resolved
+root           1  0.1  0.3  21528 12376 ?        Ss   15:25   0:00 /sbin/init
+root         179  0.0  0.3 1756096 12160 ?       Ssl  15:25   0:00 /usr/libexec/wsl-pro-service -vv
+service status
+nginx is NOT running 
+ssh is NOT running 
