@@ -25,6 +25,6 @@ The output is appended to a log file named healthlog.txt.
 2. vi healthcheck.sh        = to write inside the file
 3. chmod 777 healthcheck.sh = to change the permissions
 4. ./healthcheck.sh         = executes the file
-5. cat healthlog.txt        = checks the content of the file
+5. cat healthlog.txt        = checks the content of the file.
 
 
